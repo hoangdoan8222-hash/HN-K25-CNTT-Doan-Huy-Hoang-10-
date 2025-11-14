@@ -96,7 +96,7 @@ int main() {
             printf("Nhap phan tu can tim: ");
             scanf("%d", &x);
 
-            // s?p x?p tru?c khi tÏm nh? ph‚n
+            // s?p x?p tru?c khi t√¨m nh? ph√¢n
             for (int i = 0; i < n - 1; i++) {
                 int min = i;
                 for (int j = i + 1; j < n; j++)
@@ -128,7 +128,7 @@ int main() {
         }
 
         else if (chon == 10) {
-            int b[MAXN], j = 0;
+            int b[MAX], j = 0;
             for (int i = 0; i < n; i++)
                 if (a[i] >= 0) b[j++] = a[i];
             for (int i = 0; i < n; i++)
@@ -149,4 +149,5 @@ int main() {
 
     return 0;
 }
+
 
